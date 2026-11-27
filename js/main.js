@@ -499,3 +499,20 @@ function initFaqCategories() {
   });
 }
 
+/* ---------- Chart Hover ---------- */
+function initChartHover() {
+  document.querySelectorAll('.bar-chart-item').forEach(item => {
+    const bar = item.querySelector('.bar-chart-bar');
+    if (!bar) return;
+    // Set value display from data attribute
+    const value = bar.getAttribute('data-value');
+    if (value) {
+      const valueEl = item.querySelector('.bar-chart-value');
+      if (valueEl) valueEl.textContent = value;
+    }
+    // Set height from data-percent
+    const percent = bar.getAttribute('data-percent') || 50;
+    bar.style.height = percent + '%';
+  });
+}
+
