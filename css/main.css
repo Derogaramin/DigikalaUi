@@ -3941,3 +3941,61 @@ p { margin-bottom: var(--space-3); }
 }
 
 /* ============================================
+   NOTIFICATION DROPDOWN
+   ============================================ */
+.notification-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.notification-item {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border-light);
+  transition: var(--transition);
+}
+
+.notification-item:hover {
+  background-color: var(--color-bg-alt);
+}
+
+.notification-item.unread {
+  background-color: var(--color-primary-light);
+}
+
+.notification-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-heading);
+  margin-bottom: var(--space-1);
+}
+
+.notification-text {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-1);
+}
+
+.notification-time {
+  font-size: 0.7rem;
+  color: var(--color-text-light);
+}
+
+/* ============================================
