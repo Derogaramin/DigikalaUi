@@ -3872,3 +3872,56 @@ p { margin-bottom: var(--space-3); }
 }
 
 /* ============================================
+   WISHLIST GRID
+   ============================================ */
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.wishlist-card {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  position: relative;
+}
+
+.wishlist-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.wishlist-remove {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  width: 32px;
+  height: 32px;
+  background-color: var(--color-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  box-shadow: var(--shadow-sm);
+  z-index: 2;
+}
+
+.wishlist-remove:hover {
+  color: var(--color-danger);
+  background-color: var(--color-primary-light);
+}
+
+.wishlist-card .product-card-img {
+  height: 160px;
+}
+
+.wishlist-card-actions {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+/* ============================================
