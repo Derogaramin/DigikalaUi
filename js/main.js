@@ -478,3 +478,24 @@ function initAdminMobileMenu() {
   });
 }
 
+/* ---------- FAQ Categories ---------- */
+function initFaqCategories() {
+  document.querySelectorAll('.faq-category').forEach(cat => {
+    cat.addEventListener('click', function() {
+      document.querySelectorAll('.faq-category').forEach(c => c.classList.remove('active'));
+      this.classList.add('active');
+      const target = this.getAttribute('data-category');
+      if (target) {
+        document.querySelectorAll('.accordion-item').forEach(item => {
+          const cat = item.getAttribute('data-category') || '';
+          if (target === 'all' || cat === target) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      }
+    });
+  });
+}
+
