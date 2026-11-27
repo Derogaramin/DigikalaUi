@@ -193,3 +193,16 @@ digikala-ui-kit/
 
 ---
 
+## تکنولوژی‌ها
+
+- **HTML5** – ساختار معنایی صفحات
+- **CSS3** – استایل‌نویسی با CSS Variables، Flexbox و Grid
+- **JavaScript** (Vanilla) – تعاملات سمت کاربر بدون هیچ فریم‌ورک
+- **فونت Vazirmatn** – فونت فارسی از طریق CDN:
+  ```
+  https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css
+  ```
+- **SVG** – آیکون‌ها و تصاویر برداری
+
+---
+
