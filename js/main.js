@@ -516,3 +516,15 @@ function initChartHover() {
   });
 }
 
+/* ---------- Table Row Selection ---------- */
+function initTableRowSelection() {
+  document.querySelectorAll('.data-table .select-all').forEach(cb => {
+    cb.addEventListener('change', function() {
+      const table = this.closest('.data-table');
+      table.querySelectorAll('.row-checkbox input[type="checkbox"]').forEach(c => {
+        c.checked = this.checked;
+      });
+    });
+  });
+}
+
