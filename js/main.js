@@ -546,3 +546,10 @@ function initCopyToClipboard() {
   });
 }
 
+/* ---------- Confirm Action ---------- */
+function confirmAction(message, callback) {
+  if (window.confirm(message)) {
+    callback();
+  }
+}
+
