@@ -3313,3 +3313,127 @@ p { margin-bottom: var(--space-3); }
 }
 
 /* ============================================
+   PAYMENT RESULT PAGES
+   ============================================ */
+.result-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  padding: var(--space-12) var(--space-4);
+}
+
+.result-icon {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-5);
+  position: relative;
+}
+
+.result-icon.success {
+  background-color: #e8f5e9;
+  color: var(--color-success);
+}
+
+.result-icon.failure {
+  background-color: #ffebee;
+  color: var(--color-danger);
+}
+
+.result-icon.pending {
+  background-color: #fff8e1;
+  color: var(--color-warning);
+}
+
+.result-icon svg {
+  width: 64px;
+  height: 64px;
+}
+
+.result-icon.success::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 2px solid #e8f5e9;
+  animation: pulse 2s ease-out infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+.result-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text-heading);
+  margin-bottom: var(--space-2);
+}
+
+.result-description {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-5);
+  max-width: 480px;
+}
+
+.result-actions {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: var(--space-6);
+}
+
+.result-receipt {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+  max-width: 480px;
+  width: 100%;
+  text-align: right;
+  margin-top: var(--space-4);
+}
+
+.result-receipt h4 {
+  font-size: 1rem;
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.result-receipt-row {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-2) 0;
+  font-size: 0.88rem;
+  border-bottom: 1px dashed var(--color-border-light);
+}
+
+.result-receipt-row:last-child {
+  border-bottom: none;
+  padding-top: var(--space-3);
+  margin-top: var(--space-2);
+  border-top: 2px solid var(--color-text-heading);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.result-receipt-row .label {
+  color: var(--color-text-muted);
+}
+
+.result-receipt-row .value {
+  color: var(--color-text-heading);
+  font-weight: 500;
+}
+
+/* ============================================
