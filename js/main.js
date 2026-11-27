@@ -292,3 +292,20 @@ function initSearchSuggest() {
   }
 }
 
+/* ---------- Sticky Header ---------- */
+function initStickyHeader() {
+  const header = document.querySelector('.site-header');
+  if (!header) return;
+  let lastScroll = 0;
+
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.scrollY;
+    if (currentScroll > 100) {
+      header.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
+    } else {
+      header.style.boxShadow = 'var(--shadow-sm)';
+    }
+    lastScroll = currentScroll;
+  });
+}
+
