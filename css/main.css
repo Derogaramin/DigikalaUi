@@ -267,3 +267,29 @@ p { margin-bottom: var(--space-3); }
   border-radius: var(--radius-md);
 }
 
+/* ---------- Badges ---------- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--space-2);
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  line-height: 1.5;
+}
+
+.badge-primary { background-color: var(--color-primary); color: white; }
+.badge-success { background-color: var(--color-success); color: white; }
+.badge-warning { background-color: var(--color-warning); color: white; }
+.badge-secondary { background-color: var(--color-secondary); color: white; }
+.badge-light { background-color: var(--color-bg); color: var(--color-text); }
+.badge-outline { background-color: transparent; border: 1px solid currentColor; }
+
+.badge-discount {
+  background-color: var(--color-primary);
+  color: white;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+}
+
