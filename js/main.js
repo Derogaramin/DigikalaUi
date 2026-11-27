@@ -553,3 +553,7 @@ function confirmAction(message, callback) {
   }
 }
 
+/* ---------- Print Receipt ---------- */
+function printReceipt() {
+  window.print();
+}
