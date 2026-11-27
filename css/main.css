@@ -2244,3 +2244,68 @@ p { margin-bottom: var(--space-3); }
 }
 
 /* ============================================
+   ABOUT PAGE
+   ============================================ */
+.about-hero {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  color: white;
+  border-radius: var(--radius-lg);
+  padding: var(--space-12) var(--space-6);
+  text-align: center;
+  margin-bottom: var(--space-6);
+}
+
+.about-hero h1 {
+  color: white;
+  font-size: 2.25rem;
+  margin-bottom: var(--space-3);
+}
+
+.about-hero p {
+  font-size: 1rem;
+  opacity: 0.95;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+  margin: var(--space-6) 0;
+}
+
+.about-stat {
+  background-color: var(--color-white);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: var(--space-2);
+}
+
+.about-stat-label {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.about-content {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.about-content p {
+  font-size: 0.95rem;
+  line-height: 1.9;
+  margin-bottom: var(--space-4);
+}
+
+/* ============================================
