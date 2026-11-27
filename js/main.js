@@ -111,3 +111,33 @@ function initHeroCarousel() {
   });
 }
 
+/* ---------- Tabs ---------- */
+function initTabs() {
+  document.querySelectorAll('[data-tabs]').forEach(tabGroup => {
+    const links = tabGroup.querySelectorAll('.tab-link');
+    const contents = tabGroup.querySelectorAll('.tab-content');
+    links.forEach(link => {
+      link.addEventListener('click', () => {
+        const target = link.getAttribute('data-tab');
+        links.forEach(l => l.classList.remove('active'));
+        contents.forEach(c => c.classList.remove('active'));
+        link.classList.add('active');
+        const content = tabGroup.querySelector(`[data-tab-content="${target}"]`);
+        if (content) content.classList.add('active');
+      });
+    });
+  });
+
+  // Auth tabs
+  document.querySelectorAll('.auth-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const target = tab.getAttribute('data-auth');
+      document.querySelectorAll('.auth-tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.auth-form').forEach(f => f.classList.remove('active'));
+      tab.classList.add('active');
+      const form = document.querySelector(`[data-auth-form="${target}"]`);
+      if (form) form.classList.add('active');
+    });
+  });
+}
+
