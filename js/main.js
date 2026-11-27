@@ -171,3 +171,23 @@ function initQuantityControls() {
   });
 }
 
+/* ---------- Add to Cart ---------- */
+function initAddToCart() {
+  document.querySelectorAll('[data-add-to-cart]').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      const productName = this.getAttribute('data-product-name') || 'محصول';
+      showToast(`${productName} به سبد خرید اضافه شد`, 'success');
+
+      // Update cart badge
+      const badge = document.querySelector('.cart-badge .badge');
+      if (badge) {
+        let count = parseInt(badge.textContent) || 0;
+        count++;
+        badge.textContent = count;
+        badge.style.display = 'flex';
+      }
+    });
+  });
+}
+
