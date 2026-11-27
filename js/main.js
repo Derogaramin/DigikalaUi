@@ -226,3 +226,69 @@ function initBackToTop() {
   });
 }
 
+/* ---------- Search Suggestion ---------- */
+function initSearchSuggest() {
+  const searchInput = document.querySelector('.search-box input');
+  if (!searchInput) return;
+
+  const suggestions = [
+    'گوشی موبایل سامسونگ',
+    'لپ تاپ لنوو',
+    'هدفون بلوتوثی',
+    'ساعت هوشمند',
+    'کفش ورزشی',
+    'تلویزیون ال‌جی',
+    'ماشین لباسشویی',
+    'یخچال فریزر'
+  ];
+
+  const dropdown = document.createElement('div');
+  dropdown.className = 'search-dropdown';
+  dropdown.style.cssText = `
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    z-index: 50;
+    display: none;
+    max-height: 320px;
+    overflow-y: auto;
+  `;
+  searchInput.parentElement.appendChild(dropdown);
+
+  searchInput.addEventListener('focus', function() {
+    if (this.value.length >= 0) {
+      showSuggestions(suggestions);
+    }
+  });
+
+  searchInput.addEventListener('input', function() {
+    const q = this.value.toLowerCase();
+    const filtered = suggestions.filter(s => s.includes(q) || s.toLowerCase().includes(q));
+    showSuggestions(filtered);
+  });
+
+  document.addEventListener('click', function(e) {
+    if (!e.target.closest('.search-box')) {
+      dropdown.style.display = 'none';
+    }
+  });
+
+  function showSuggestions(items) {
+    if (!items.length) {
+      dropdown.style.display = 'none';
+      return;
+    }
+    dropdown.innerHTML = items.map(item => `
+      <a href="search.html?q=${encodeURIComponent(item)}" style="display:block;padding:10px 16px;font-size:0.85rem;color:var(--color-text);border-bottom:1px solid var(--color-border-light);">
+        ${item}
+      </a>
+    `).join('');
+    dropdown.style.display = 'block';
+  }
+}
+
