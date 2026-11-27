@@ -422,3 +422,16 @@ document.querySelectorAll('.otp-input').forEach((input, index, inputs) => {
   });
 });
 
+/* ============================================
+   EXTENDED INTERACTIONS (v2)
+   ============================================ */
+
+document.addEventListener('DOMContentLoaded', function() {
+  initAccordion();
+  initAdminMobileMenu();
+  initFaqCategories();
+  initChartHover();
+  initTableRowSelection();
+  initCopyToClipboard();
+});
+
