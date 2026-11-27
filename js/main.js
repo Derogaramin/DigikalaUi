@@ -435,3 +435,23 @@ document.addEventListener('DOMContentLoaded', function() {
   initCopyToClipboard();
 });
 
+/* ---------- Accordion ---------- */
+function initAccordion() {
+  document.querySelectorAll('.accordion-header').forEach(header => {
+    header.addEventListener('click', function() {
+      const item = this.parentElement;
+      const wasOpen = item.classList.contains('open');
+
+      // Close siblings in same accordion (single-open behavior)
+      const accordion = item.closest('.accordion');
+      if (accordion) {
+        accordion.querySelectorAll('.accordion-item').forEach(i => i.classList.remove('open'));
+      }
+
+      if (!wasOpen) {
+        item.classList.add('open');
+      }
+    });
+  });
+}
+
