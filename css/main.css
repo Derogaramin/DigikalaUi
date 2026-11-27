@@ -1253,3 +1253,24 @@ p { margin-bottom: var(--space-3); }
 }
 
 /* ============================================
+   PAGE LAYOUT
+   ============================================ */
+.page {
+  padding: var(--space-4) 0;
+  min-height: 60vh;
+}
+
+.page-title {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-4);
+  color: var(--color-text-heading);
+}
+
+.page-header {
+  background-color: var(--color-white);
+  padding: var(--space-6) 0;
+  margin-bottom: var(--space-4);
+  border-radius: var(--radius-lg);
+}
+
+/* ============================================
