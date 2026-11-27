@@ -375,3 +375,19 @@ function toggleFilterGroup(header) {
   }
 }
 
+/* ---------- Address / Shipping selection ---------- */
+document.addEventListener('click', function(e) {
+  if (e.target.closest('.address-card')) {
+    document.querySelectorAll('.address-card').forEach(c => c.classList.remove('selected'));
+    e.target.closest('.address-card').classList.add('selected');
+  }
+  if (e.target.closest('.shipping-option')) {
+    document.querySelectorAll('.shipping-option').forEach(c => c.classList.remove('selected'));
+    e.target.closest('.shipping-option').classList.add('selected');
+  }
+  if (e.target.closest('.payment-method')) {
+    document.querySelectorAll('.payment-method').forEach(c => c.classList.remove('selected'));
+    e.target.closest('.payment-method').classList.add('selected');
+  }
+});
+
