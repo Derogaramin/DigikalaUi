@@ -391,3 +391,20 @@ document.addEventListener('click', function(e) {
   }
 });
 
+/* ---------- Remove from Cart ---------- */
+document.addEventListener('click', function(e) {
+  if (e.target.closest('.cart-item-remove')) {
+    const item = e.target.closest('.cart-item');
+    if (item) {
+      item.style.opacity = '0';
+      item.style.transform = 'translateX(-100%)';
+      item.style.transition = 'all 0.3s ease';
+      setTimeout(() => {
+        item.remove();
+        updateCartTotals();
+        showToast('محصول از سبد حذف شد', 'warning');
+      }, 300);
+    }
+  }
+});
+
