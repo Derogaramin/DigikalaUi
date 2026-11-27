@@ -360,3 +360,8 @@ function updateCartTotals() {
   }
 }
 
+/* ---------- Persian Number Helper ---------- */
+function toPersianNum(num) {
+  return num.toString().replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+}
+
