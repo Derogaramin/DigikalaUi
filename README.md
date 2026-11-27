@@ -271,3 +271,59 @@ npx serve .
 
 ---
 
+## سفارشی‌سازی
+
+تمام رنگ‌ها، فاصله‌ها، شعاع‌ها و سایه‌ها به‌صورت متغیر در ابتدای فایل `css/main.css` تعریف شده‌اند. برای تغییر ظاهر کلی، فقط این مقادیر را ویرایش کنید:
+
+```css
+:root {
+  /* رنگ‌ها - پالت دیجی‌کالا */
+  --color-primary: #ef4056;          /* رنگ اصلی (قرمز دیجی‌کالا) */
+  --color-primary-dark: #d63851;
+  --color-primary-light: #fde2e6;
+  --color-secondary: #19bfd3;        /* رنگ ثانویه (فیروزه‌ای) */
+  --color-secondary-dark: #0eabc0;
+
+  --color-success: #4cb845;
+  --color-warning: #f9a825;
+  --color-danger:  #ef4056;
+  --color-info:    #19bfd3;
+
+  --color-text:          #3f4064;
+  --color-text-heading:  #1a1a1a;
+  --color-text-muted:    #81858b;
+  --color-text-light:    #b6b6b6;
+
+  --color-bg:        #f0f0f1;
+  --color-bg-alt:    #f9f9f9;
+  --color-white:     #ffffff;
+  --color-border:    #e0e0e2;
+
+  --color-footer-bg:   #616161;
+  --color-footer-dark: #414141;
+
+  /* فاصله‌ها */
+  --space-1: 4px;   --space-2: 8px;   --space-3: 12px;
+  --space-4: 16px;  --space-5: 20px;  --space-6: 24px;
+  --space-8: 32px;  --space-10: 40px; --space-12: 48px;
+
+  /* شعاع گوشه‌ها */
+  --radius-sm: 4px;  --radius-md: 8px;
+  --radius-lg: 16px; --radius-xl: 24px; --radius-full: 999px;
+
+  /* سایه‌ها */
+  --shadow-xs: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+
+  /* چیدمان */
+  --header-height: 72px;
+  --container-max: 1240px;
+}
+```
+
+برای تغییر رنگ برند کل پروژه، کافی است مقدار `--color-primary` را عوض کنید تا تمام دکمه‌ها، لینک‌ها و عناصر فعال به‌صورت خودکار به‌روز شوند.
+
+---
+
