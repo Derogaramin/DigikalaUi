@@ -1,5 +1,9 @@
 # دیجی‌کالا UI Kit
 
+> **نویسنده:** [Amin Derogar](https://github.com/Derogaramin) — [derogaramin.ir](https://derogaramin.ir)  
+> **مخزن گیت‌هاب:** [Derogaramin/DigikalaUi](https://github.com/Derogaramin/DigikalaUi)  
+> **ایمیل:** derogaramin@gmail.com
+
 قالب رابط کاربری (**UI Kit**) فروشگاه اینترنتی دیجی‌کالا، ساخته‌شده با **HTML5**، **CSS3** و **JavaScript** خالص (بدون فریم‌ورک). این پروژه یک نمونه‌ی کامل و واکنش‌گرا به زبان فارسی و با پشتیبانی کامل از **RTL** است که برای ساخت صفحات فروشگاهی، آموزش طراحی فرانت‌اند و نمونه‌سازی سریع مناسب می‌باشد.
 
 > این پروژه صرفاً یک نمونه‌ی آموزشی است و هیچ ارتباط رسمی با شرکت دیجی‌کالا ندارد.
@@ -346,3 +350,42 @@ npx serve .
 © ۱۴۰۳ – فروشگاه اینترنتی دیجی‌کالا (نمونه قالب HTML)
 
 این پروژه صرفاً جهت آموزش و نمونه‌سازی تهیه شده است و ارتباط رسمی با برند دیجی‌کالا ندارد. استفاده از کد آزاد است.
+
+---
+
+## درباره نویسنده
+
+این پروژه توسط **Amin Derogar** بازسازی و توسعه یافته است.
+
+| مشخصه | مقدار |
+|-------|-------|
+| **نام** | Amin Derogar |
+| **نام کاربری گیت‌هاب** | [@Derogaramin](https://github.com/Derogaramin) |
+| **ایمیل** | [derogaramin@gmail.com](mailto:derogaramin@gmail.com) |
+| **وب‌سایت** | [derogaramin.ir](https://derogaramin.ir) |
+| **شناسه گیت‌هاب** | 198945388 |
+
+### پروفایل گیت‌هاب
+
+- **آدرس:** [https://github.com/Derogaramin](https://github.com/Derogaramin)
+- **آواتار:** ![آواتار](https://avatars.githubusercontent.com/u/198945388?v=4)
+
+### مخزن این پروژه
+
+این پروژه در گیت‌هاب میزبانی می‌شود:
+
+```
+https://github.com/Derogaramin/DigikalaUi
+```
+
+### ارتباط با نویسنده
+
+برای پرسش‌ها، پیشنهادها یا گزارش اشکال می‌توانید از طریق راه‌های زیر در ارتباط باشید:
+
+- **ایمیل:** derogaramin@gmail.com
+- **گیت‌هاب:** [@Derogaramin](https://github.com/Derogaramin)
+- **وب‌سایت:** [derogaramin.ir](https://derogaramin.ir)
+
+---
+
+> **نکته:** تمامی کامیت‌های این مخزن توسط `Amin Derogar <derogaramin@gmail.com>` ثبت شده‌اند. تاریخچه کامیت‌ها به‌صورت اتمیک و گام‌به‌گام سازمان‌دهی شده است تا روند بازسازی پروژه به‌طور شفاف قابل پیگیری باشد.
