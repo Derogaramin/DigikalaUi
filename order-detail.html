@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سفارش #۱۴۰۳-۸۹۲۴۵۶ - دیجی‌کالا</title>
+  <meta name="description" content="جزئیات سفارش - فروشگاه اینترنتی دیجی‌کالا">
+  <link rel="stylesheet" href="css/main.css">
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+  <style>
+    /* Page-specific helpers */
+    .order-detail-page-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-3);
+      background-color: var(--color-white);
+      padding: var(--space-5);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: var(--space-4);
+    }
+    .order-detail-page-header h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--color-text-heading);
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      flex-wrap: wrap;
+    }
+    .order-detail-page-header .actions {
+      display: flex;
+      gap: var(--space-2);
+      flex-wrap: wrap;
+    }
+
+    .order-detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: var(--space-4);
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .order-detail-grid { grid-template-columns: 1fr; }
+    }
+
+    .order-detail-main { display: flex; flex-direction: column; gap: var(--space-4); }
+    .order-detail-aside { position: sticky; top: calc(var(--header-height) + var(--space-4)); display: flex; flex-direction: column; gap: var(--space-4); }
+
+    .panel-title-row {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      font-weight: 700;
+      color: var(--color-text-heading);
+      font-size: 1rem;
+      margin: 0;
+    }
+
+    /* Order items */
+    .order-item {
+      display: grid;
+      grid-template-columns: 80px 1fr auto;
+      gap: var(--space-3);
+      align-items: center;
+      padding: var(--space-3) 0;
+      border-bottom: 1px solid var(--color-border-light);
+    }
+    .order-item:last-child { border-bottom: none; }
+    .order-item-img {
+      width: 80px; height: 80px;
+      background-color: var(--color-bg-alt);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .order-item-img img { width: 100%; height: 100%; object-fit: contain; }
+    .order-item-title { font-size: 0.9rem; font-weight: 600; color: var(--color-text-heading); margin-bottom: 2px; }
+    .order-item-variant { font-size: 0.78rem; color: var(--color-text-muted); margin-bottom: var(--space-1); }
+    .order-item-qty { font-size: 0.8rem; color: var(--color-text-muted); }
+    .order-item-price {
+      text-align: left;
+    }
+    .order-item-price .unit { font-size: 0.78rem; color: var(--color-text-muted); margin-bottom: 2px; }
+    .order-item-price .total { font-size: 0.95rem; font-weight: 700; color: var(--color-text-heading); white-space: nowrap; }
+
+    /* Compact timeline for "order progress" card */
+    .compact-timeline .timeline-item { padding-bottom: var(--space-3); }
+    .compact-timeline .timeline-desc { font-size: 0.8rem; }
+
+    /* Address card rows */
+    .info-row {
+      display: flex;
+      gap: var(--space-3);
+      padding: var(--space-2) 0;
+      font-size: 0.88rem;
+      border-bottom: 1px dashed var(--color-border-light);
+    }
+    .info-row:last-child { border-bottom: none; }
+    .info-row .info-label {
+      flex-shrink: 0;
+      width: 110px;
+      color: var(--color-text-muted);
+    }
+    .info-row .info-value {
+      color: var(--color-text-heading);
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <!-- Top utility bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <a href="about.html">درباره دیجی‌کالا</a>
+        <a href="blog.html">وبلاگ</a>
+        <a href="contact.html">تماس با ما</a>
+      </div>
+      <div class="top-bar-right">
+        <span class="location-selector">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+          تهران - تحویل اکسپرس
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main header -->
+  <div class="main-header">
+    <div class="container">
+      <button class="mobile-menu-toggle" aria-label="منو">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+        </svg>
+      </button>
+
+      <a href="index.html" class="logo">
+        <span class="logo-icon">دی</span>
+        دیجی‌کالا
+      </a>
+
+      <div class="search-box">
+        <input type="text" placeholder="جستجو در دیجی‌کالا...">
+        <button class="search-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.35-4.35"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="header-actions">
+        <a href="auth.html" class="header-action-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+          <span>ورود | ثبت‌نام</span>
+        </a>
+        <a href="cart.html" class="header-action-btn cart-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="badge">۲</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation with mega menu -->
+  <nav class="main-nav">
+    <div class="container">
+      <ul class="nav-list">
+        <li class="nav-item has-mega">
+          <a class="nav-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+            دسته‌بندی کالاها
+          </a>
+          <div class="mega-menu">
+            <div class="mega-menu-grid">
+              <div class="mega-menu-column">
+                <h4>کالای دیجیتال</h4>
+                <ul>
+                  <li><a href="category.html">موبایل</a></li>
+                  <li><a href="category.html">لپ تاپ</a></li>
+                  <li><a href="category.html">تبلت</a></li>
+                  <li><a href="category.html">هدفون و هندزفری</a></li>
+                  <li><a href="category.html">کنسول بازی</a></li>
+                  <li><a href="category.html">دوربین</a></li>
+                </ul>
+              </div>
+              <div class="mega-menu-column">
+                <h4>مد و پوشاک</h4>
+                <ul>
+                  <li><a href="category.html">لباس مردانه</a></li>
+                  <li><a href="category.html">لباس زنانه</a></li>
+                  <li><a href="category.html">لباس بچگانه</a></li>
+                  <li><a href="category.html">کفش</a></li>
+                  <li><a href="category.html">کیف و چمدان</a></li>
+                  <li><a href="category.html">اکسسوری</a></li>
+                </ul>
+              </div>
+              <div class="mega-menu-column">
+                <h4>خانه و آشپزخانه</h4>
+                <ul>
+                  <li><a href="category.html">لوازم خانگی</a></li>
+                  <li><a href="category.html">آشپزخانه</a></li>
+                  <li><a href="category.html">صوتی و تصویری</a></li>
+                  <li><a href="category.html">مبلمان</a></li>
+                  <li><a href="category.html">تزئینات خانه</a></li>
+                  <li><a href="category.html">نور و روشنایی</a></li>
+                </ul>
+              </div>
+              <div class="mega-menu-column">
+                <h4>زیبایی و سلامت</h4>
+                <ul>
+                  <li><a href="category.html">لوازم آرایشی</a></li>
+                  <li><a href="category.html">مراقبت پوست</a></li>
+                  <li><a href="category.html">عطر و ادکلن</a></li>
+                  <li><a href="category.html">مکمل غذایی</a></li>
+                  <li><a href="category.html">تجهیزات پزشکی</a></li>
+                  <li><a href="category.html">سلامت و تناسب اندام</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"><a href="category.html" class="nav-link">سوپرمارکت</a></li>
+        <li class="nav-item"><a href="category.html" class="nav-link">تخفیف‌ها و پیشنهادها</a></li>
+        <li class="nav-item"><a href="blog.html" class="nav-link">وبلاگ</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">درباره ما</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        <li class="nav-item"><a href="category.html" class="nav-link">کارت هدیه</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<div class="nav-overlay"></div>
+
+<!-- ============ MAIN CONTENT ============ -->
+<main>
+  <div class="container">
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+      <a href="index.html">خانه</a>
+      <span class="breadcrumb-separator">/</span>
+      <a href="profile.html">پنل کاربری</a>
+      <span class="breadcrumb-separator">/</span>
+      <a href="profile.html">سفارش‌های من</a>
+      <span class="breadcrumb-separator">/</span>
+      <span class="breadcrumb-current">سفارش #۱۴۰۳-۸۹۲۴۵۶</span>
+    </nav>
+
+    <!-- Page header: order number + status + actions -->
+    <div class="order-detail-page-header">
+      <h1>
+        سفارش #۱۴۰۳-۸۹۲۴۵۶
+        <span class="status-badge status-shipped">در حال ارسال</span>
+      </h1>
+      <div class="actions">
+        <a href="order-tracking.html" class="btn btn-outline btn-sm">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <polygon points="10 8 16 12 10 16 10 8"/>
+          </svg>
+          پیگیری سفارش
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" onclick="window.print();">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 6 2 18 2 18 9"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          دانلود فاکتور
+        </button>
+      </div>
+    </div>
+
+    <!-- Two-column layout: main content + sidebar -->
+    <div class="order-detail-grid">
+
+      <!-- Main column -->
+      <div class="order-detail-main">
+
+        <!-- Order items card -->
+        <div class="card">
+          <div class="card-header">
+            <h3 class="panel-title-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="9" cy="21" r="1"/>
+                <circle cx="20" cy="21" r="1"/>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+              </svg>
+              آیتم‌های سفارش
+            </h3>
+          </div>
+          <div class="card-body">
+
+            <!-- Item 1 -->
+            <div class="order-item">
+              <div class="order-item-img"><img src="https://picsum.photos/seed/order-phone/80/80" alt="گوشی سامسونگ"></div>
+              <div>
+                <div class="order-item-title">گوشی موبایل سامسونگ Galaxy S23 Ultra</div>
+                <div class="order-item-variant">رنگ: مشی · حافظه: ۲۵۶ گیگابایت</div>
+                <div class="order-item-qty">تعداد: ۱ عدد</div>
+              </div>
+              <div class="order-item-price">
+                <div class="unit">۴۲,۰۰۰,۰۰۰ تومان</div>
+                <div class="total">۴۲,۰۰۰,۰۰۰ ت</div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="order-item">
+              <div class="order-item-img"><img src="https://picsum.photos/seed/order-headphone/80/80" alt="هدفون سونی"></div>
+              <div>
+                <div class="order-item-title">هدفون بی‌سیم سونی WH-1000XM5</div>
+                <div class="order-item-variant">رنگ: مشکی</div>
+                <div class="order-item-qty">تعداد: ۲ عدد</div>
+              </div>
+              <div class="order-item-price">
+                <div class="unit">۱۸,۵۰۰,۰۰۰ تومان</div>
+                <div class="total">۳۷,۰۰۰,۰۰۰ ت</div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="order-item">
+              <div class="order-item-img"><img src="https://picsum.photos/seed/order-keyboard/80/80" alt="کیبورد لاجیتک"></div>
+              <div>
+                <div class="order-item-title">کیبورد مکانیکی لاجیتک G915 TKL</div>
+                <div class="order-item-variant">طرح سوئیچ: Liner Red · با Uzbek LED</div>
+                <div class="order-item-qty">تعداد: ۱ عدد</div>
+              </div>
+              <div class="order-item-price">
+                <div class="unit">۳,۲۰۰,۰۰۰ تومان</div>
+                <div class="total">۳,۲۰۰,۰۰۰ ت</div>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="order-item">
+              <div class="order-item-img"><img src="https://picsum.photos/seed/order-mouse/80/80" alt="موس لاجیتک"></div>
+              <div>
+                <div class="order-item-title">موس بی‌سیم لاجیتک MX Master 3S</div>
+                <div class="order-item-variant">رنگ: خاکستری</div>
+                <div class="order-item-qty">تعداد: ۱ عدد</div>
+              </div>
+              <div class="order-item-price">
+                <div class="unit">۳,۸۵۰,۰۰۰ تومان</div>
+                <div class="total">۳,۸۵۰,۰۰۰ ت</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Delivery address card -->
+        <div class="card">
+          <div class="card-header">
+            <h3 class="panel-title-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+              آدرس تحویل
+            </h3>
+          </div>
+          <div class="card-body">
+            <div class="info-row">
+              <span class="info-label">گیرنده:</span>
+              <span class="info-value">علی رضایی</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">آدرس کامل:</span>
+              <span class="info-value">
+                تهران، خیابان ولیعصر، بالاتر از میدان ونک، کوچه گلستان، پلاک ۱۲۳، واحد ۴
+              </span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">کد پستی:</span>
+              <span class="info-value">۱۹۴۳۵۶۷۸۹۰</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">تلفن:</span>
+              <span class="info-value" dir="ltr">۰۹۱۲۳۴۵۶۷۸۹</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment method card -->
+        <div class="card">
+          <div class="card-header">
+            <h3 class="panel-title-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+                <line x1="1" y1="10" x2="23" y2="10"/>
+              </svg>
+              روش پرداخت
+            </h3>
+          </div>
+          <div class="card-body">
+            <div class="info-row">
+              <span class="info-label">روش پرداخت:</span>
+              <span class="info-value">پرداخت آنلاین - درگاه زرین‌پال</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">شماره تراکنش:</span>
+              <span class="info-value" dir="ltr">۹۸۷۶۵۴۳۲۱</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">وضعیت پرداخت:</span>
+              <span class="info-value">
+                <span class="status-badge status-paid">پرداخت شده</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order progress card (compact timeline, 3 steps) -->
+        <div class="card">
+          <div class="card-header">
+            <h3 class="panel-title-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+              روند سفارش
+            </h3>
+          </div>
+          <div class="card-body">
+            <div class="timeline compact-timeline">
+
+              <div class="timeline-item completed">
+                <div class="timeline-dot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                </div>
+                <div class="timeline-content">
+                  <h4 class="timeline-title">ثبت و تأیید سفارش</h4>
+                  <div class="timeline-time">۱۴۰۳/۰۸/۱۵ - ۱۰:۳۰</div>
+                  <p class="timeline-desc">سفارش در سیستم ثبت و توسط انبار تأیید و بسته‌بندی شد.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item current">
+                <div class="timeline-dot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="1" y="3" width="15" height="13" rx="2"/>
+                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                    <circle cx="5.5" cy="18.5" r="2.5"/>
+                    <circle cx="18.5" cy="18.5" r="2.5"/>
+                  </svg>
+                </div>
+                <div class="timeline-content">
+                  <h4 class="timeline-title">ارسال و در راه</h4>
+                  <div class="timeline-time">۱۴۰۳/۰۸/۱۵ - ۱۶:۲۰</div>
+                  <p class="timeline-desc">سفارش به پیک تحویل داده شد و در حال ارسال به آدرس شماست.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item pending">
+                <div class="timeline-dot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                    <polyline points="9 22 9 12 15 12 15 22"/>
+                  </svg>
+                </div>
+                <div class="timeline-content">
+                  <h4 class="timeline-title">تحویل به مشتری</h4>
+                  <div class="timeline-time">زمان تخمینی: ۱۴۰۳/۰۸/۱۵ - ۱۹:۳۰</div>
+                  <p class="timeline-desc">سفارش به گیرنده تحویل داده خواهد شد.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Sidebar: order summary -->
+      <aside class="order-detail-aside">
+
+        <div class="cart-summary">
+          <h3 class="sidebar-title">خلاصه سفارش</h3>
+
+          <div class="summary-row">
+            <span>جمع کالاها</span>
+            <span>۸۶,۰۵۰,۰۰۰ تومان</span>
+          </div>
+          <div class="summary-row">
+            <span>هزینه ارسال</span>
+            <span>۳۵,۰۰۰ تومان</span>
+          </div>
+          <div class="summary-row">
+            <span>تخفیف</span>
+            <span>۵۰,۰۰۰ تومان</span>
+          </div>
+          <div class="summary-row">
+            <span>مالیات بر ارزش افزوده</span>
+            <span>۷,۳۰۰,۰۰۰ تومان</span>
+          </div>
+
+          <div class="summary-row summary-total">
+            <span>جمع کل پرداخت شده</span>
+            <span class="price-final">۹۳,۳۳۵,۰۰۰ ت</span>
+          </div>
+
+          <button type="button" class="btn btn-outline btn-block" style="margin-top: 16px;" onclick="window.print();">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 6 2 18 2 18 9"/>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+              <rect x="6" y="14" width="12" height="8"/>
+            </svg>
+            پرینت فاکتور
+          </button>
+
+          <a href="profile.html" class="btn btn-ghost btn-block" style="margin-top: 8px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6"/>
+            </svg>
+            بازگشت به سفارش‌های من
+          </a>
+        </div>
+
+      </aside>
+
+    </div>
+
+  </div>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-column">
+        <h5>با دیجی‌کالا</h5>
+        <ul>
+          <li><a href="about.html">اتاق خبر دیجی‌کالا</a></li>
+          <li><a href="about.html">فرصت‌های شغلی</a></li>
+          <li><a href="about.html">تماس با ما</a></li>
+          <li><a href="about.html">درباره دیجی‌کالا</a></li>
+          <li><a href="about.html">همکاری با ما</a></li>
+          <li><a href="about.html">گزارش تخلف</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h5>خدمات مشتریان</h5>
+        <ul>
+          <li><a href="contact.html">پاسخ به پرسش‌های متداول</a></li>
+          <li><a href="contact.html">رویه‌های بازگرداندن کالا</a></li>
+          <li><a href="contact.html">شرایط استفاده</a></li>
+          <li><a href="contact.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">روش‌های ارسال</a></li>
+          <li><a href="contact.html">پیگیری وضعیت سفارش</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h5>راهنمای خرید</h5>
+        <ul>
+          <li><a href="blog.html">نحوه ثبت سفارش</a></li>
+          <li><a href="blog.html">رویه ارسال سفارش</a></li>
+          <li><a href="blog.html">شیوه‌های پرداخت</a></li>
+          <li><a href="blog.html">خرید کالای دیجیتال</a></li>
+          <li><a href="blog.html">خرید مد و پوشاک</a></li>
+          <li><a href="blog.html">خرید لوازم خانگی</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column footer-newsletter">
+        <h5>خبرنامه</h5>
+        <p>برای اطلاع از تخفیف‌ها و جدیدترین محصولات، عضو خبرنامه شوید.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('عضویت شما با موفقیت ثبت شد');">
+          <input type="email" placeholder="ایمیل خود را وارد کنید" required>
+          <button type="submit">ثبت</button>
+        </form>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="اینستاگرام">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="تلگرام">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.022c.242-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.643.136-.953l11.566-4.458c.538-.196 1.006.128.832.938z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="آپارات">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.5 14.5l-5.5 3-5.5-3v-5l5.5-3 5.5 3v5z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="یوتیوب">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h5>اپلیکیشن دیجی‌کالا</h5>
+        <div class="footer-apps">
+          <a href="#" class="app-link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.08l.01-.01zM12 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+            <span>دانلود برای iOS</span>
+          </a>
+          <a href="#" class="app-link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M3 20.5V3.5c0-.59.34-1.11.84-1.35L13.69 12 3.84 21.85c-.5-.25-.84-.76-.84-1.35zm13.81-5.38l-3.74-3.74 3.74-3.74 4.3 2.45c1.13.64 1.13 2.24 0 2.89l-4.3 2.45v-.01zm-3.74-3.74L4.42 2.06c.24-.06.51-.04.78.07l9.92 5.66-2.96 2.96-.09-.17zm-9.81 11.92c.34-.18.61-.46.81-.78l8.99-8.99 2.96 2.96-9.92 5.66c-.27.11-.54.13-.78.07l-.06-.92z"/></svg>
+            <span>دانلود برای Android</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© ۱۴۰۳ - فروشگاه اینترنتی دیجی‌کالا (نمونه قالب HTML)</p>
+      <div class="footer-trust">
+        <span class="trust-badge">نماد اعتماد الکترونیکی</span>
+        <span class="trust-badge">SAMAN-e-NO</span>
+        <span class="trust-badge">SSL امن</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
