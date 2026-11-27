@@ -116,3 +116,80 @@
 
 ---
 
+## ساختار پروژه
+
+```
+digikala-ui-kit/
+├── index.html              # صفحه اصلی
+├── category.html           # دسته‌بندی محصولات
+├── product.html            # صفحه محصول
+├── cart.html               # سبد خرید
+├── checkout.html           # تسویه حساب
+├── search.html             # جستجو
+├── all-categories.html     # همه دسته‌بندی‌ها
+├── brands.html             # برندها
+├── compare.html            # مقایسه محصولات
+├── payment-success.html    # پرداخت موفق
+├── payment-failed.html     # پرداخت ناموفق
+├── order-tracking.html     # پیگیری سفارش
+├── order-detail.html       # جزئیات سفارش
+├── auth.html               # ورود / ثبت‌نام
+├── forgot-password.html    # فراموشی رمز عبور
+├── verify-email.html       # تأیید ایمیل
+├── reset-password.html     # تنظیم مجدد رمز
+├── register-success.html   # موفقیت ثبت‌نام
+├── lock-screen.html        # صفحه قفل
+├── profile.html            # پروفایل کاربری
+├── wishlist.html           # علاقه‌مندی‌ها
+├── blog.html               # وبلاگ
+├── blog-post.html          # تک‌مقاله
+├── faq.html                # سوالات متداول
+├── about.html              # درباره ما
+├── contact.html            # تماس با ما
+├── 404.html                # خطای ۴۰۴
+├── 403.html                # خطای ۴۰۳
+├── 500.html                # خطای ۵۰۰
+├── admin/
+│   ├── dashboard.html      # داشبورد مدیریت
+│   ├── products.html       # مدیریت محصولات
+│   ├── orders.html         # مدیریت سفارش‌ها
+│   ├── users.html          # مدیریت کاربران
+│   ├── categories.html     # دسته‌بندی‌ها
+│   ├── brands.html         # برندها
+│   ├── coupons.html        # کوپن‌های تخفیف
+│   ├── reviews.html        # نظرات محصولات
+│   ├── comments.html       # پیام‌ها
+│   ├── inventory.html      # موجودی انبار
+│   ├── shipping.html       # روش‌های ارسال
+│   ├── payments.html       # پرداخت‌ها
+│   ├── refunds.html        # بازگشت وجه
+│   ├── returns.html        # مرجوعی
+│   ├── sellers.html        # فروشندگان
+│   ├── banners.html        # بنرها
+│   ├── pages.html          # صفحات استاتیک
+│   ├── blog-posts.html     # مقالات وبلاگ
+│   ├── messages.html       # پیام‌های مستقیم
+│   ├── tickets.html        # تیکت‌های پشتیبانی
+│   ├── newsletter.html     # خبرنامه
+│   ├── notifications.html  # اعلان‌ها
+│   ├── roles.html          # نقش‌ها
+│   ├── permissions.html    # دسترسی‌ها
+│   ├── staff.html          # کارمندان
+│   ├── settings.html       # تنظیمات
+│   ├── profile.html        # پروفایل مدیر
+│   ├── reports-sales.html       # گزارش فروش
+│   ├── reports-products.html    # گزارش محصولات
+│   ├── reports-customers.html   # گزارش مشتریان
+│   ├── login-logs.html     # لاگ ورود
+│   ├── activity-logs.html  # لاگ فعالیت
+│   ├── seo.html            # تنظیمات SEO
+│   └── email-templates.html # قالب‌های ایمیل
+├── README.md               # راهنمای پروژه (این فایل)
+├── css/
+│   └── main.css            # استایل اصلی (شامل CSS Variables)
+└── js/
+    └── main.js             # اسکریپت اصلی (کاروسل، منو، سبد و ...)
+```
+
+---
+
