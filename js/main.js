@@ -336,3 +336,27 @@ function showToast(message, type = 'info') {
   }, 3000);
 }
 
+/* ---------- Cart Totals Update ---------- */
+function updateCartTotals() {
+  const cartItems = document.querySelectorAll('.cart-item');
+  let subtotal = 0;
+
+  cartItems.forEach(item => {
+    const priceText = item.querySelector('.cart-item-price .price-final')?.textContent || '0';
+    const price = parseInt(priceText.replace(/[^0-9]/g, '')) || 0;
+    const qty = parseInt(item.querySelector('.quantity-value')?.textContent) || 1;
+    subtotal += price * qty;
+  });
+
+  const subtotalEl = document.querySelector('.summary-subtotal .price-final');
+  if (subtotalEl) {
+    subtotalEl.textContent = subtotal.toLocaleString('fa-IR') + ' تومان';
+  }
+
+  const totalEl = document.querySelector('.summary-total .price-final');
+  if (totalEl) {
+    const shipping = 35000;
+    totalEl.textContent = (subtotal + shipping).toLocaleString('fa-IR') + ' تومان';
+  }
+}
+
