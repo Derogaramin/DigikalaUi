@@ -77,3 +77,37 @@ function initProductCarousels() {
   });
 }
 
+/* ---------- Hero Carousel ---------- */
+function initHeroCarousel() {
+  const carousels = document.querySelectorAll('.hero-carousel');
+  carousels.forEach(carousel => {
+    const slides = carousel.querySelector('.hero-slides');
+    const dots = carousel.querySelectorAll('.hero-dot');
+    const prevBtn = carousel.querySelector('.hero-control.prev');
+    const nextBtn = carousel.querySelector('.hero-control.next');
+    if (!slides) return;
+
+    let current = 0;
+    const total = slides.children.length;
+
+    function goTo(index) {
+      current = (index + total) % total;
+      // RTL: translate positive direction
+      slides.style.transform = `translateX(${current * 100}%)`;
+      dots.forEach((d, i) => d.classList.toggle('active', i === current));
+    }
+
+    if (prevBtn) prevBtn.addEventListener('click', () => goTo(current - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => goTo(current + 1));
+    dots.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
+
+    // Auto-play
+    let interval = setInterval(() => goTo(current + 1), 5000);
+
+    carousel.addEventListener('mouseenter', () => clearInterval(interval));
+    carousel.addEventListener('mouseleave', () => {
+      interval = setInterval(() => goTo(current + 1), 5000);
+    });
+  });
+}
+
