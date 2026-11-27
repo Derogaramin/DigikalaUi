@@ -2717,3 +2717,37 @@ p { margin-bottom: var(--space-3); }
 }
 
 /* ============================================
+   EXTENDED COMPONENTS (v2)
+   Admin, Dashboard, Result pages, Timeline,
+   Accordion, Compare, Charts, Brand grid
+   ============================================ */
+
+/* ---------- Status Badges (extended) ---------- */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 3px var(--space-2);
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  line-height: 1.5;
+}
+.status-badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+.status-completed { background-color: #e8f5e9; color: #2e7d32; }
+.status-processing { background-color: #fff3e0; color: #e65100; }
+.status-pending { background-color: #e1f5fe; color: #0277bd; }
+.status-cancelled { background-color: #ffebee; color: #c62828; }
+.status-shipped { background-color: #f3e5f5; color: #6a1b9a; }
+.status-delivered { background-color: #e8f5e9; color: #2e7d32; }
+.status-paid { background-color: #e0f2f1; color: #00695c; }
+.status-failed { background-color: #ffebee; color: #c62828; }
+.status-refunded { background-color: #fff8e1; color: #f57c00; }
+
+/* ============================================
