@@ -141,3 +141,33 @@ function initTabs() {
   });
 }
 
+/* ---------- Quantity Controls ---------- */
+function initQuantityControls() {
+  document.querySelectorAll('.quantity-control').forEach(control => {
+    const decBtn = control.querySelector('.quantity-dec');
+    const incBtn = control.querySelector('.quantity-inc');
+    const valueEl = control.querySelector('.quantity-value');
+
+    if (!valueEl) return;
+    let value = parseInt(valueEl.textContent) || 1;
+
+    if (decBtn) {
+      decBtn.addEventListener('click', () => {
+        if (value > 1) {
+          value--;
+          valueEl.textContent = value;
+          updateCartTotals();
+        }
+      });
+    }
+
+    if (incBtn) {
+      incBtn.addEventListener('click', () => {
+        value++;
+        valueEl.textContent = value;
+        updateCartTotals();
+      });
+    }
+  });
+}
+
