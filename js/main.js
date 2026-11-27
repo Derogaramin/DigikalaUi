@@ -408,3 +408,17 @@ document.addEventListener('click', function(e) {
   }
 });
 
+/* ---------- OTP Input Auto-advance ---------- */
+document.querySelectorAll('.otp-input').forEach((input, index, inputs) => {
+  input.addEventListener('input', function() {
+    if (this.value.length === 1 && index < inputs.length - 1) {
+      inputs[index + 1].focus();
+    }
+  });
+  input.addEventListener('keydown', function(e) {
+    if (e.key === 'Backspace' && !this.value && index > 0) {
+      inputs[index - 1].focus();
+    }
+  });
+});
+
