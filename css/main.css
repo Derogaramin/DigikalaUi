@@ -389,3 +389,18 @@ p { margin-bottom: var(--space-3); }
   cursor: pointer;
 }
 
+/* ---------- Breadcrumb ---------- */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) 0;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  flex-wrap: wrap;
+}
+
+.breadcrumb a:hover { color: var(--color-primary); }
+.breadcrumb-separator { color: var(--color-text-light); }
+.breadcrumb-current { color: var(--color-text); font-weight: 500; }
+
