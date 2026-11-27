@@ -365,3 +365,13 @@ function toPersianNum(num) {
   return num.toString().replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
 }
 
+/* ---------- Filter Toggle (Category Page) ---------- */
+function toggleFilterGroup(header) {
+  const group = header.parentElement;
+  const options = group.querySelector('.filter-options, .price-range');
+  if (options) {
+    options.style.display = options.style.display === 'none' ? 'block' : 'none';
+    group.classList.toggle('collapsed');
+  }
+}
+
