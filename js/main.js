@@ -528,3 +528,21 @@ function initTableRowSelection() {
   });
 }
 
+/* ---------- Copy to Clipboard ---------- */
+function initCopyToClipboard() {
+  document.querySelectorAll('[data-copy]').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const target = this.getAttribute('data-copy');
+      const el = document.querySelector(target);
+      if (el) {
+        const text = el.textContent || el.value;
+        navigator.clipboard.writeText(text).then(() => {
+          showToast('کپی شد', 'success');
+        }).catch(() => {
+          showToast('خطا در کپی', 'error');
+        });
+      }
+    });
+  });
+}
+
