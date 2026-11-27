@@ -3925,3 +3925,19 @@ p { margin-bottom: var(--space-3); }
 }
 
 /* ============================================
+   ERROR PAGES (extended)
+   ============================================ */
+.error-page.error-500 .error-code { color: var(--color-warning); }
+.error-page.error-403 .error-code { color: var(--color-text-muted); }
+
+.error-illustration {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto var(--space-5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+}
+
+/* ============================================
