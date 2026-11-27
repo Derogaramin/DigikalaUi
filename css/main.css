@@ -1212,3 +1212,44 @@ p { margin-bottom: var(--space-3); }
 }
 
 /* ============================================
+   BANNERS
+   ============================================ */
+.banner-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin: var(--space-6) 0;
+}
+
+.banner-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  padding: var(--space-6);
+  color: white;
+}
+
+.banner-card.banner-1 {
+  background: linear-gradient(135deg, #ef4056 0%, #d63851 100%);
+}
+
+.banner-card.banner-2 {
+  background: linear-gradient(135deg, #19bfd3 0%, #0eabc0 100%);
+}
+
+.banner-card h3 {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: var(--space-2);
+}
+
+.banner-card p {
+  font-size: 0.9rem;
+  opacity: 0.95;
+  margin-bottom: var(--space-4);
+}
+
+/* ============================================
