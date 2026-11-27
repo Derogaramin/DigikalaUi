@@ -455,3 +455,26 @@ function initAccordion() {
   });
 }
 
+/* ---------- Admin Mobile Menu ---------- */
+function initAdminMobileMenu() {
+  const toggle = document.querySelector('.admin-menu-toggle');
+  const sidebar = document.querySelector('.admin-sidebar');
+  if (!toggle || !sidebar) return;
+
+  const overlay = document.createElement('div');
+  overlay.className = 'nav-overlay';
+  document.body.appendChild(overlay);
+
+  toggle.addEventListener('click', () => {
+    sidebar.classList.toggle('open');
+    overlay.classList.toggle('open');
+    document.body.style.overflow = sidebar.classList.contains('open') ? 'hidden' : '';
+  });
+
+  overlay.addEventListener('click', () => {
+    sidebar.classList.remove('open');
+    overlay.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+}
+
