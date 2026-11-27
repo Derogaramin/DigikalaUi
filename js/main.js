@@ -15,3 +15,29 @@ document.addEventListener('DOMContentLoaded', function() {
   initStickyHeader();
 });
 
+/* ---------- Mobile Menu ---------- */
+function initMobileMenu() {
+  const toggle = document.querySelector('.mobile-menu-toggle');
+  const nav = document.querySelector('.main-nav');
+  const overlay = document.querySelector('.nav-overlay');
+
+  if (!toggle || !nav) return;
+
+  // Create overlay if not exists
+  const overlayEl = overlay || document.createElement('div');
+  overlayEl.className = 'nav-overlay';
+  if (!overlay) document.body.appendChild(overlayEl);
+
+  toggle.addEventListener('click', function() {
+    nav.classList.toggle('open');
+    overlayEl.classList.toggle('open');
+    document.body.style.overflow = nav.classList.contains('open') ? 'hidden' : '';
+  });
+
+  overlayEl.addEventListener('click', function() {
+    nav.classList.remove('open');
+    overlayEl.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+}
+
