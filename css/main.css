@@ -922,3 +922,36 @@ p { margin-bottom: var(--space-3); }
   width: 24px;
 }
 
+/* ============================================
+   SERVICE STRIP
+   ============================================ */
+.service-strip {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-6);
+  margin: var(--space-4) 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: var(--shadow-sm);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.service-item svg {
+  width: 32px;
+  height: 32px;
+  color: var(--color-primary);
+}
+
+.service-item span {
+  font-size: 0.85rem;
+  color: var(--color-text);
+}
+
