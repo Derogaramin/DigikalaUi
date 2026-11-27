@@ -55,3 +55,25 @@ function initMegaMenu() {
   });
 }
 
+/* ---------- Product Carousels ---------- */
+function initProductCarousels() {
+  document.querySelectorAll('[data-carousel]').forEach(carousel => {
+    const inner = carousel.querySelector('.product-carousel-inner');
+    const prevBtn = carousel.querySelector('.carousel-arrow.prev');
+    const nextBtn = carousel.querySelector('.carousel-arrow.next');
+    if (!inner) return;
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', () => {
+        // RTL: prev goes right (positive direction)
+        inner.scrollBy({ left: 400, behavior: 'smooth' });
+      });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        inner.scrollBy({ left: -400, behavior: 'smooth' });
+      });
+    }
+  });
+}
+
