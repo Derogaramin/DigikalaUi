@@ -41,3 +41,17 @@ function initMobileMenu() {
   });
 }
 
+/* ---------- Mega Menu ---------- */
+function initMegaMenu() {
+  const items = document.querySelectorAll('.nav-item.has-mega');
+  items.forEach(item => {
+    const link = item.querySelector('.nav-link');
+    if (window.innerWidth <= 768 && link) {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        item.classList.toggle('open');
+      });
+    }
+  });
+}
+
